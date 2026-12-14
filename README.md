@@ -145,12 +145,18 @@ if __name__ == "__main__":
     visualize_product_data(products)
 ```
 ### Output:
-![alt text](image.png)
-![alt text](image-1.png)
-![alt text](image-2.png)
-![alt text](image-3.png)
 
-![alt text](image-4.png)
+
+<img width="919" height="514" alt="image" src="https://github.com/user-attachments/assets/b0212af2-1fa4-4e05-84ac-0b10d9db2a8d" />
+
+<img width="929" height="508" alt="image" src="https://github.com/user-attachments/assets/a4d75ddf-eedd-403a-b1ff-d21428979c79" />
+
+<img width="930" height="513" alt="image" src="https://github.com/user-attachments/assets/71c4ae94-2bce-4a01-92e2-4c36894f12cf" />
+
+<img width="918" height="329" alt="image" src="https://github.com/user-attachments/assets/219c14eb-c540-482c-b52e-1e9637c470ad" />
+
+<img width="790" height="521" alt="image" src="https://github.com/user-attachments/assets/c3bebbb7-e352-47c7-8bd7-0dcaab42a8bc" />
+
 
 ### Result:
 Thus, the Web Scraping on Amazon using (beautifulsoup) Python was performed successfully.
